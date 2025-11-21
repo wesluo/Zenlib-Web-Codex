@@ -1,0 +1,73 @@
+/*
+  Approved Zenlit design tokens.
+  Update this file to adjust theming without touching components.
+*/
+
+:root {
+  /* Brand violets */
+  --brand-400: #a78bfa;
+  --brand-500: #8b5cf6;
+  --brand-600: #7c3aed;
+  --brand-700: #6d28d9;
+
+  /* Accent colors */
+  --kpi-lime: #d4ff3f;
+  --mint-500: #06d6a0;
+  --orange-500: #f59e0b;
+
+  /* Surfaces & neutrals */
+  --bg-950: #0e0a19;
+  --bg-900: #151226;
+  --bg-850: #18132a;
+  --bg-800: #1c1831;
+  --border: #2a2740;
+
+  /* Text colors */
+  --text: #f8fafc;
+  --text-muted: #94a3b8;
+  --text-on-brand: #ffffff;
+
+  /* Focus */
+  --focus-ring: 0 0 0 3px color-mix(in srgb, var(--brand-500), transparent 70%);
+
+  /* Typography */
+  --font-sans: "Space Grotesk", "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  --font-serif: "Playfair Display", "Times New Roman", serif;
+  --font-size-100: 0.875rem; /* 14 */
+  --font-size-200: 1rem;     /* 16 */
+  --font-size-300: 1.125rem; /* 18 */
+  --font-size-400: 1.25rem;  /* 20 */
+  --font-size-700: 2rem;     /* 32 */
+  --font-size-900: clamp(2.5rem, 5vw, 4.5rem);
+  --lh-tight: 1.15;
+  --lh-normal: 1.5;
+  --lh-loose: 1.75;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+  --space-10: 4rem;
+
+  /* Radius */
+  --radius-0: 0;
+  --radius-1: 8px;
+  --radius-2: 16px;
+  --radius-3: 28px;
+
+  /* Shadows */
+  --shadow-1: 0 10px 30px rgba(0,0,0,0.35);
+  --shadow-card: 0 20px 60px rgba(15,10,30,0.6);
+
+  /* Derived semantics */
+  --color-primary: var(--brand-500);
+  --color-primary-strong: var(--brand-600);
+  --color-surface: var(--bg-800);
+  --color-elevated: color-mix(in srgb, var(--bg-800), var(--brand-700) 12%);
+  --color-background: radial-gradient(circle at top right, rgba(124,58,237,0.35), transparent 55%), var(--bg-900);
+  --color-panel: linear-gradient(135deg, rgba(11,8,20,0.8), rgba(38,23,51,0.9));
+}

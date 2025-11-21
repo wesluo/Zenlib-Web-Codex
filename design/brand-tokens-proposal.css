@@ -1,0 +1,63 @@
+/* Draft brand tokens – not yet wired into src/ */
+:root {
+  /* Brand (Violet) */
+  --brand-400: #A78BFA;
+  --brand-500: #8B5CF6; /* primary */
+  --brand-600: #7C3AED;
+  --brand-700: #6D28D9;
+
+  /* Accents */
+  --kpi-lime: #D4FF3F; /* KPI highlight */
+  --mint-500: #06D6A0; /* success */
+  --orange-500: #F59E0B; /* callouts/badges */
+
+  /* Dark surfaces */
+  --bg-950: #0E0A19;
+  --bg-900: #151226; /* page background */
+  --bg-800: #1C1831; /* elevated surfaces */
+  --border:  #2A2740;
+
+  /* Text */
+  --text: #F8FAFC;
+  --text-muted: #94A3B8;
+  --text-on-brand: #FFFFFF;
+
+  /* Semantics */
+  --color-primary: var(--brand-500);
+  --color-accent:  var(--kpi-lime);
+  --color-success: var(--mint-500);
+  --color-warning: var(--orange-500);
+  --color-bg: var(--bg-900);
+  --color-surface: var(--bg-800);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --color-text-muted: var(--text-muted);
+
+  /* Focus */
+  --focus-ring: 0 0 0 3px color-mix(in srgb, var(--brand-500), transparent 70%);
+}
+
+/* Lightweight preview styles */
+html, body { height: 100%; }
+body { background: var(--color-bg); color: var(--color-text); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; margin: 0; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
+.swatch { border: 1px solid var(--color-border); border-radius: 12px; overflow: hidden; }
+.swatch .chip { height: 64px; }
+.swatch .meta { padding: 10px 12px; font-size: 12px; color: var(--color-text-muted); }
+.chip.brand   { background: var(--brand-500); }
+.chip.brand-600 { background: var(--brand-600); }
+.chip.brand-700 { background: var(--brand-700); }
+.chip.lime    { background: var(--kpi-lime); color: #122; }
+.chip.mint    { background: var(--mint-500); }
+.chip.orange  { background: var(--orange-500); }
+.chip.bg900   { background: var(--bg-900); }
+.chip.bg800   { background: var(--bg-800); }
+
+.row { display: flex; gap: 12px; flex-wrap: wrap; margin-block: 16px; }
+.card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 14px; padding: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.25); }
+.btn { appearance: none; border: 1px solid var(--color-border); background: var(--bg-800); color: var(--color-text); padding: 10px 14px; border-radius: 999px; cursor: pointer; }
+.btn-primary { background: var(--color-primary); border-color: color-mix(in srgb, var(--color-primary), black 15%); color: var(--text-on-brand); }
+.btn-primary:focus-visible { outline: none; box-shadow: var(--focus-ring); }
+.kpi { font-size: 40px; font-weight: 800; color: var(--kpi-lime); letter-spacing: 0.5px; }
+
